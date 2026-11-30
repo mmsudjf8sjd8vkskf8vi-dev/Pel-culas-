@@ -67,8 +67,7 @@ header {
 }
 
 .barra input:focus {
-  outline: none;
-  border-color: #7c9cff;
+  outline: 2px solid #3b5bdb;
 }
 
 .barra button {
@@ -82,5 +81,10 @@ header {
 }
 
 .barra button:hover {
-  background: #4c6ef5;
+  background: #2f4bb8;
+}
+
+@media (max-width: 600px) {
+  .burbuja { max-width: 90%; }
+  header, .barra { padding: 12px; }
 }
